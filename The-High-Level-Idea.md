@@ -128,7 +128,7 @@ TRANSACTION_FEATURES = {
 
 With the objects, relationships, and feature computations specified, you just need to wire up an instance of `zhuan` with data source connectors and sink connectors, it will calculate the features based on the data sources and save them into the configured data sink.
 
-### Supported data sources and sinks
+### Supported connectors
 - Postgres
 - Snowflake
 - Kafka
