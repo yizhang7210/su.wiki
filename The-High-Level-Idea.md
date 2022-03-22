@@ -91,7 +91,7 @@ For example, to define a feature on a "user" object, imagine each user being a n
 ```
 
 Then we can define features declaratively:
-```
+```python
 USER_FEATURES = {
     "object": "user",
     "key": "id",
@@ -127,5 +127,14 @@ TRANSACTION_FEATURES = {
 # Deployment
 
 With the objects, relationships, and feature computations specified, you just need to wire up an instance of `zhuan` with data source connectors and sink connectors, it will calculate the features based on the data sources and save them into the configured data sink.
+
+### Supported data sources and sinks
+- Postgres
+- Snowflake
+- Kafka
+- Redshift
+
+### Note
+`zhuan` works particularly well with a data sink set up to be a `feature store`'s offline store. This would allow the features to be readily served in the data pipeline.
 
 
