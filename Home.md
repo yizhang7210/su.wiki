@@ -1,1 +1,1 @@
-Welcome to the zhuan wiki!
+Welcome to the su wiki!
