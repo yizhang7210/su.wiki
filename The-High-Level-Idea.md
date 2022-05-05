@@ -4,7 +4,7 @@ Practical machine learning is 90% feature engineering. And feature engineering i
 1. Typically Data Scientists are the ones exploring the data and decides on how to construct the features, however it's likely some other engineers that have to build the feature engineering pipelines to compute the features in production and deal with its scale and maintenance issues.
 2. Even for data engineers building the feature engineering pipeline, it's usually a significant amount of custom work of data processing, including joins, filters, aggregations etc.
 
-What if there is a **declarative** feature engineering framework that allows Data Scientists to specify their feature computations, connect to the data sources and sinks, and put together an end-to-end feature engineering pipeline in the matter of hours? That's what `zhuan` aims to do.
+What if there is a **declarative** feature engineering framework that allows Data Scientists to specify their feature computations, connect to the data sources and sinks, and put together an end-to-end feature engineering pipeline in the matter of hours? That's what `su` aims to do.
 
 
 # Configuration
@@ -126,7 +126,7 @@ TRANSACTION_FEATURES = {
 
 # Deployment
 
-With the objects, relationships, and feature computations specified, you just need to wire up an instance of `zhuan` with data source connectors and sink connectors, it will calculate the features based on the data sources and save them into the configured data sink.
+With the objects, relationships, and feature computations specified, you just need to wire up an instance of `su` with data source connectors and sink connectors, it will calculate the features based on the data sources and save them into the configured data sink.
 
 ### Supported connectors
 - Postgres
@@ -135,6 +135,6 @@ With the objects, relationships, and feature computations specified, you just ne
 - Redshift
 
 ### Note
-`zhuan` works particularly well with a data sink set up to be a `feature store`'s offline store. This would allow the features to be readily served in the data pipeline.
+`su` works particularly well with a data sink set up to be a `feature store`'s offline store. This would allow the features to be readily served in the data pipeline.
 
 
